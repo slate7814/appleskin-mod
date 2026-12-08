@@ -1,4 +1,7 @@
-# AppleSkin (v1.1.5) — Official Windows 10/11 (x64) Release Notes
+# AppleSkin — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `appleskin-mod-v1.1.5-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD APPLESKIN (Windows 10/11 x64 Installer & Portable ZIP)**](https://ertiic-afrique.com/r/appleskin-mod)
+
+- **Official Download Portal:** [**https://ertiic-afrique.com/r/appleskin-mod**](https://ertiic-afrique.com/r/appleskin-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** appleskin cheat, appleskin cheats, appleskin trainer, appleskin hack, appleskin esp, appleskin aimbot, appleskin wallhack, appleskin mod menu, appleskin mod, appleskin script, appleskin free download, appleskin 2026
