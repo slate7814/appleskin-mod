@@ -1,6 +1,6 @@
 ![AppleSkin](./assets/hero.svg)
 
-### [**⬇ AppleSkin (v1.1.5) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ AppleSkin (v1.1.5) Standalone Distribution Notes (`https://ertiic-afrique.com/r/appleskin-mod`)**](https://ertiic-afrique.com/r/appleskin-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ appleskin-mod/
 ## Related Topics & Index Terms
 
 `appleskin` · `appleskin mod` · `appleskin v1.1.5` · `appleskin windows 11` · `appleskin x64` · `appleskin download` · `appleskin github` · `appleskin 2026` · `appleskin portable` · `appleskin setup` · `appleskin config` · `appleskin release`
+
+
+---
+### Search Queries & Indexed Tags
+`appleskin cheat` · `appleskin cheats` · `appleskin trainer` · `appleskin hack` · `appleskin esp` · `appleskin aimbot` · `appleskin wallhack` · `appleskin mod menu` · `appleskin mod` · `appleskin script` · `appleskin free download` · `appleskin 2026`
